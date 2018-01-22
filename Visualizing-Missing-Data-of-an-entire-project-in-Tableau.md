@@ -9,4 +9,4 @@ Once downloaded, load the workbook in Tableau and check to see if there are any 
 
 ![total readings per hour of all sensors example](https://user-images.githubusercontent.com/30536250/35249306-939632cc-ff75-11e7-93d5-03fd7e2aa2ff.png)
 
-Note: If you have data that isn't automatically uploaded to the database - such as Hobo data - you may just have data that didn't get uploaded yet, not necessarily missing data. In order to check what kind of missing data you may have, go to the Wiki page for Readings per House and Appliance.
+Note: If you have data that isn't automatically uploaded to the database - such as Hobo data - you may just have data that didn't get uploaded yet, not necessarily missing data. In order to check what kind of missing data you may have, go to the Wiki page for **Readings per House and Appliance**.
