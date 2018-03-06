@@ -21,7 +21,7 @@ If you need a workbook like this one for another database you will need to creat
 ![outliers_opening_new_workbook](https://user-images.githubusercontent.com/30536250/36181017-e4d33830-10c6-11e8-9c67-1eb5d92b0d7b.png)
 
  1. Select the sensor_info or purpose table (whichever table gives you all the information about each sensor), and inner-join it with the reading table.
-**(insert image here)**
+![outliers_innerjoin](https://user-images.githubusercontent.com/30536250/37006640-5fd0ca00-207d-11e8-9b47-17dbd5da8552.png)
 
  1. Create a box-and-whisker plot with the Purpose Id dimension in the Columns box, and the value or reading measure in the Rows box.
 ![outliers_boxplot](https://user-images.githubusercontent.com/30536250/36181077-46a5dbda-10c7-11e8-90b2-bde2dfa810b2.png)
@@ -32,10 +32,11 @@ If you need a workbook like this one for another database you will need to creat
  1. Drag the Type dimension (or whichever dimension gives you the type of unit being measured) to the Color Mark.
 ![outliers_type_color](https://user-images.githubusercontent.com/30536250/36181133-9417a164-10c7-11e8-9120-84f06fdf3574.png)
 
- 1. Drag the Purpose Id & the Datetime (or Reading Timestamp) to the Detail Mark.
-**(insert image here)**
-
  1. Decide which types you want to group in a single graph, and create graphs to include all of the types. (I grouped everything with the same unit on individual graphs) (It may be time-consuming to wait for the request to be processed for all of these, so it may be worthwhile to create an extract before doing this step)
-**(insert image here)**
+![outliers_group](https://user-images.githubusercontent.com/30536250/37006970-0a19225e-207f-11e8-9a85-6e0d5271db6f.png)
 
- 1. 
+ 1. (Optional) Create a Dashboard.
+![outlier_dashboard](https://user-images.githubusercontent.com/30536250/37007096-b4d4bb90-207f-11e8-8653-8d8338e55628.png)
+
+ 1. (Optional cont.) Drag multiple sheets onto the dashboard to view multiple sheets at the same time.
+![outliers_dashboard_group](https://user-images.githubusercontent.com/30536250/37007099-b730e8e6-207f-11e8-93c4-37cf81955732.png)
