@@ -23,7 +23,7 @@ If you need a workbook like this one for another database you will need to creat
  1. Select the sensor_info or purpose table (whichever table gives you all the information about each sensor), and inner-join it with the reading table.
 ![outliers_innerjoin](https://user-images.githubusercontent.com/30536250/37006640-5fd0ca00-207d-11e8-9b47-17dbd5da8552.png)
 
- 1. Create a box-and-whisker plot with the Purpose Id dimension in the Columns box, and the value or reading measure in the Rows box.
+ 1. Change the plot type to a box-and-whisker plot with the Purpose Id dimension in the Columns box, and the value or reading measure in the Rows box.
 ![outliers_boxplot](https://user-images.githubusercontent.com/30536250/36181077-46a5dbda-10c7-11e8-90b2-bde2dfa810b2.png)
 
  1. Disaggregate the measures by unchecking the box in the drop-down list seen below.
